@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "337340186767",
+    "project_id": "edureka-ecommerce",
+    "storage_bucket": "edureka-ecommerce.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337340186767:android:ac9c76b31b1626c8c6f0fa",
+        "android_client_info": {
+          "package_name": "com.example.edureka_shopping"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "337340186767-q9as3gs0p0gppgtujrj3ldrcch7lsp5p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsrwhW97X6sPKs-SMKXP736heOvYr3O7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "337340186767-q9as3gs0p0gppgtujrj3ldrcch7lsp5p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
